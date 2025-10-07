@@ -1,0 +1,5 @@
+{
+  "name": "Veo3 Cinematic Prompt Generator",
+  "description": "A tool to generate detailed, cinematic Veo3 prompts for 8-second videos with an authentic Arab-themed atmosphere. Includes options for camera style and generates dialogue in various Arabic dialects.",
+  "requestFramePermissions": []
+}
